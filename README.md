@@ -1,5 +1,9 @@
 # GTA Mouse Macro
 
+> Want the same side-button clicker alongside keyboard controls? [Game Input Hub](https://github.com/iloveyouopenai-oss/game-input-hub) adds an English input lock, Sticky Keys shortcut control and a Win key blocker. Each switch works independently.
+>
+> [整合版中文说明](https://github.com/iloveyouopenai-oss/game-input-hub/blob/main/README.zh-CN.md) · 保留侧键连点，新增三个独立的键盘开关。
+
 A lightweight, zero-dependency Windows auto-clicker triggered by your mouse side buttons (`XButton1` / `XButton2`). Press or hold a side button to rapidly click the left mouse button—ideal for grabbing cash, gold, or loot quickly during GTA Online heists.
 
 ## Features
